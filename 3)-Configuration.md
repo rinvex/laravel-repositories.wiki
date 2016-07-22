@@ -1,5 +1,3 @@
-## Configuration
-
 If you followed the previous integration steps, then your published config file reside at `config/rinvex.repository.php`.
 
 Config options are very expressive and self explanatory, as follows:
