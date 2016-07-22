@@ -1,5 +1,3 @@
-## Installation
-
 The best and easiest way to install this package is through [Composer](https://getcomposer.org/).
 
 ### Compatibility
