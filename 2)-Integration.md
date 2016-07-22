@@ -1,5 +1,3 @@
-## Integration
-
 **Rinvex Repository** package is framework-agnostic and as such can be integrated easily natively or with your favorite framework.
 
 ### Native Integration
