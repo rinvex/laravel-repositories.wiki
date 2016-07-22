@@ -1,19 +1,12 @@
-_**So, you decided to read more, ha?! Awesome!! :D**_
-
-> A good programmer is someone who always looks both ways before crossing a one-way street. -Doug Linder
-
-___
-
-
 #### `setContainer()`, `getContainer()`
 
 The `setContainer` method sets the IoC container instance, while `getContainer` returns it:
 ```php
 // Set the IoC container instance
-$this->setContainer(new \Illuminate\Container\Container());
+$repository->setContainer(new \Illuminate\Container\Container());
 
 // Get the IoC container instance:
-$container = $this->getContainer();
+$container = $repository->getContainer();
 ```
 
 #### `setModel()`, `getModel()`
