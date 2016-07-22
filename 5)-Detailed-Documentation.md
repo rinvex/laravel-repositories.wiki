@@ -1,37 +1,7 @@
-
-> A good programmer is someone who always looks both ways before crossing a one-way street. -Doug Linder
-
 _**So, you decided to read more, ha?! Awesome!! :D**_
 
+> A good programmer is someone who always looks both ways before crossing a one-way street. -Doug Linder
 ___
-
-
-- [`setContainer()`, `getContainer()`](#setcontainer-getcontainer)
-- [`setModel()`, `getModel()`](#setmodel-getmodel)
-- [`setRepositoryId()`, `getRepositoryId()`](#setrepositoryid-getrepositoryid)
-- [`setCacheLifetime()`, `getCacheLifetime()`](#setcachelifetime-getcachelifetime)
-- [`setCacheDriver()`, `getCacheDriver()`](#setcachedriver-getcachedriver)
-- [`enableCacheClear()`, `isCacheClearEnabled()`](#enablecacheclear-iscacheclearenabled)
-- [`createModel()`](#createmodel)
-- [`forgetCache()`](#forgetcache)
-- [`with()`](#with)
-- [`where()`](#where)
-- [`whereIn()`](#wherein)
-- [`whereNotIn()`](#wherenotin)
-- [`offset()`](#offset)
-- [`limit()`](#limit)
-- [`orderBy()`](#orderby)
-- [`find()`](#find)
-- [`findBy()`](#findby)
-- [`findAll()`](#findall)
-- [`paginate()`](#paginate)
-- [`simplePaginate()`](#simplepaginate)
-- [`findWhere()`](#findwhere)
-- [`findWhereIn()`](#findwherein)
-- [`findWhereNotIn()`](#findwherenotin)
-- [`create()`](#create)
-- [`update()`](#update)
-- [`delete()`](#delete)
 
 
 #### `setContainer()`, `getContainer()`
@@ -193,8 +163,9 @@ $allEntities = $repository->findAll();
 
 The `paginate` method paginates all entities:
 ```php
-$entitiesPagination = $repository->paginate(15);
+$entitiesPagination = $repository->paginate(15, ['*'], 'page', 2);
 ```
+As you can guess, this query the first 15 records, in the second page.
 
 #### `simplePaginate()`
 
