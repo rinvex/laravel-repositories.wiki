@@ -15,7 +15,7 @@ class FooRepository extends EloquentRepository
 ```
 That's it, you're done! Yes, it's that simple.
 
-But if you'd like more control over the container instance, or would like to pass model name dynamically you can alternatively to as follow:
+But if you'd like more control over the container instance, or would like to pass model name dynamically you can alternatively do as follow:
 ```php
 namespace App\Repositories;
 
