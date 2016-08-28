@@ -13,6 +13,19 @@
 [![SensioLabs Insight](https://img.shields.io/sensiolabs/i/8394bf3e-26c8-415a-8952-078b41110181.svg?label=SensioLabs&style=flat-square)](https://insight.sensiolabs.com/projects/8394bf3e-26c8-415a-8952-078b41110181)
 
 
+## Features
+
+- Cache, Cache, Cache!
+- Prevent code duplication.
+- Reduce potential programming errors.
+- Granularly cache queries with flexible control.
+- Apply centrally managed, consistent access rules and logic.
+- Implement and centralize a caching strategy for the domain model.
+- Improve the code’s maintainability and readability by separating client objects from domain models.
+- Maximize the amount of code that can be tested with automation and to isolate both the client object and the domain model to support unit testing.
+- Associate a behavior with the related data. For example, calculate fields or enforce complex relationships or business rules between the data elements within an entity.
+
+
 ## Quick Example (TL;DR)
 
 The `Rinvex\Repository\Repositories\BaseRepository` is an abstract class with bare minimum that concrete implementations must extend.
@@ -90,15 +103,3 @@ class BarController
 **Unless you need to dig deeper & know some advanced stuff, you can skip the following steps! :wink:**
 
 ---
-
-## Features
-
-- Cache, Cache, Cache!
-- Prevent code duplication.
-- Reduce potential programming errors.
-- Granularly cache queries with flexible control.
-- Apply centrally managed, consistent access rules and logic.
-- Implement and centralize a caching strategy for the domain model.
-- Improve the code’s maintainability and readability by separating client objects from domain models.
-- Maximize the amount of code that can be tested with automation and to isolate both the client object and the domain model to support unit testing.
-- Associate a behavior with the related data. For example, calculate fields or enforce complex relationships or business rules between the data elements within an entity.
