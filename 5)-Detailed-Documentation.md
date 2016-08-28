@@ -109,7 +109,16 @@ The `whereNotIn` method adds a "where not in" clause to the query:
 $repository->whereNotIn('id', [1, 2, 5, 8]);
 ```
 
-> **Note:** All of the `where`, `whereIn`, and `whereNotIn` methods are chainable & could be called multiple times in a single request. It will hold all where clauses in an array internally and apply them all before executing the query.
+#### `whereHas()`
+
+The `whereHas` method adds a "where has relationship" clause to the query:
+```php
+$repository->whereHas('attachments', function ($query) use ($attachment) {
+    $query->where('attachment_id', $attachment);
+});
+```
+
+> **Note:** All of the `where*` methods are chainable & could be called multiple times in a single request. It will hold all where clauses in an array internally and apply them all before executing the query.
 
 #### `offset()`
 
@@ -197,10 +206,23 @@ The `findWhereNotIn` method finds all entities matching whereNotIn conditions:
 $excludedEntities = $repository->findWhereNotIn('id', [1, 2, 5, 8]);
 ```
 
+#### `findWhereHas()`
+
+The `findWhereHas` method finds all entities matching whereHas conditions:
+```php
+$entities = $repository->findWhereHas([
+    'attachments', 
+    function ($query) use ($attachment) {
+        $query->where('attachment_id', $attachment);
+    }
+]);
+```
+
 > **Notes:**
+> - The `findWhereHas` method will return a collection of entities that match the condition inside the closure. If you need to embed the `attachments` relation, in this case, you'll need to call `with()` method before calling `findWhereHas()` like this: `$repository->with('attachments')->findWhereHas([...]);`
 > - Signature of all of the `findWhere`, `findWhereIn`, and `findWhereNotIn` methods has been changed since **v2.0.0**.
 > - All of the `findWhere`, `findWhereIn`, and `findWhereNotIn` methods utilize the `where`, `whereIn`, and `whereNotIn` methods respectively, and thus takes first argument as an array of same parameters required by the later ones.
-> - All of the `find*` methods are could be filtered with preceding `where` clauses, which is chainable by the way. All `where` clauses been hold in an array internally and applied before executing the query. Check the following example:
+> - All of the `find*` methods are could be filtered with preceding `where` clauses, which is chainable by the way. All `where` clauses been hold in an array internally and applied before executing the query. Check the following examples:
 
 Example of filtered `findAll` method:
 ```php
