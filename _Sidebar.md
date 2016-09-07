@@ -1,3 +1,4 @@
+# Documentation
 1. [Home](https://github.com/rinvex/repository/wiki)
 2. [Installation](https://github.com/rinvex/repository/wiki/Installation)
 3. [Integration](https://github.com/rinvex/repository/wiki/Integration)
