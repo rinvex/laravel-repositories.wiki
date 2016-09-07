@@ -1,2 +1,0 @@
-- Create/Update entity with relationships
-- Add test cases & use continuous integration tools
