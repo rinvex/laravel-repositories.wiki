@@ -148,11 +148,25 @@ The `orderBy` method adds an "group by" clause to the query:
 $repository->groupBy(['password'])->groupBy('name');
 ```
 
-#### `find()`
+#### `having()`
 
-The `find` method finds an entity by it's primary key:
+The `orderBy` method adds an "group by" clause to the query:
 ```php
-$entity = $repository->find(1);
+$repository->groupBy(['password'])->groupBy('name');
+```
+
+#### `having()`
+
+The `having` method adds a "and having" clause to the query:
+```php
+$repository->having('column','operator','value');
+```
+
+#### `orHaving()`
+
+The `having` method adds a "or having" clause to the query:
+```php
+$repository->orHaving('column','operator','value');
 ```
 
 #### `findBy()`
