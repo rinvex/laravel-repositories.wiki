@@ -150,13 +150,6 @@ $repository->groupBy(['password'])->groupBy('name');
 
 #### `having()`
 
-The `orderBy` method adds an "group by" clause to the query:
-```php
-$repository->groupBy(['password'])->groupBy('name');
-```
-
-#### `having()`
-
 The `having` method adds a "and having" clause to the query:
 ```php
 $repository->having('column','operator','value');
