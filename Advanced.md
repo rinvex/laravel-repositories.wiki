@@ -141,6 +141,13 @@ The `orderBy` method adds an "order by" clause to the query:
 $repository->orderBy('id', 'asc');
 ```
 
+#### `groupBy()`
+
+The `orderBy` method adds an "group by" clause to the query:
+```php
+$repository->groupBy(['password'])->groupBy('name');
+```
+
 #### `find()`
 
 The `find` method finds an entity by it's primary key:
