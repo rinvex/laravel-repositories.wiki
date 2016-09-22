@@ -278,6 +278,62 @@ $deletedEntity = $repository->delete(1);
 list($status, $instance) = $deletedEntity;
 ```
 
+#### `beginTransaction()`
+
+Start a new database transaction.
+```php
+$repository->beginTransaction();
+```
+
+#### `commit()`
+
+Commit the active database transaction.
+```php
+$repository->commit();
+```
+
+#### `rollBack()`
+
+Rollback the active database transaction.
+```php
+$repository->rollBack();
+```
+
+#### `count()`
+
+Retrieve the "count" result of the query.
+```php
+$repository->count($columns = '*');
+```
+
+#### `min()`
+
+Retrieve the minimum value of a given column.
+```php
+$repository->min($column);
+```
+
+#### `max()`
+
+Retrieve the maximum value of a given column.
+```php
+$repository->max($column);
+```
+
+#### `avg()`
+
+Retrieve the average value of a given column.
+```php
+$repository->avg($column);
+```
+    
+#### `sum()`
+
+Retrieve the sum of the values of a given column.
+```php
+$repository->sum($column);
+```
+
 > **Notes:**
 > - All `find*` methods take one more optional parameter for selected attributes.
 > - All `set*` methods returns an instance of the current repository, and thus can be chained.
